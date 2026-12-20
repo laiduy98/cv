@@ -18,8 +18,9 @@
     {
       \begin{cvitems} % Description(s) of tasks/responsibilities
         \item {Xây dựng data pipeline platform đầu tiên của công ty trên Airflow 3 và Kubernetes, triển khai theo GitOps (Helm, ArgoCD), có SSO Keycloak và phân quyền RBAC theo team.}
-        \item {Phát triển 16 DAG (rủi ro thiên tai, Météo-France, benchmark) chạy qua KubernetesPodOperator, lưu trữ trên S3 và theo dõi bằng MLflow.}
+        \item {Phát triển các DAG để nội bộ hoá dữ liệu địa lý cho platform của công ty (rủi ro thiên tai, Météo-France, benchmark), chạy qua KubernetesPodOperator, lưu trữ trên S3 và theo dõi bằng MLflow.}
         \item {Xây dựng hệ thống đánh giá cho trợ lý giọng nói (Gemini Live, RAG) với người dùng giả lập, LLM-as-judge (DeepEval) và theo dõi điểm số trên MLflow.}
+        \item {Bảo trì và mở rộng Internal Developer Platform (Backstage, Crossplane) phục vụ cấp phát hạ tầng self-service.}
       \end{cvitems}
     }
 
@@ -33,7 +34,7 @@
     {
       \begin{cvitems} % Description(s) of tasks/responsibilities
         \item {Xây dựng module RAG theo yêu cầu khách hàng, gồm nạp dữ liệu tự động (Lambda/S3), OpenAI embeddings và semantic search (OpenSearch).}
-        \item {Phát triển và bảo trì Izberg, platform SaaS B2B cho phép các nhà bán lẻ lớn vận hành marketplace riêng (monolith Django \textasciitilde 4 triệu dòng code, microservice và xử lý bất đồng bộ với Celery trên AWS).}
+        \item {Phát triển và bảo trì Izberg, platform SaaS B2B cho phép các nhà bán lẻ lớn vận hành marketplace riêng (monolith Django, microservice và xử lý bất đồng bộ với Celery trên AWS).}
         \item {Hỗ trợ vận hành production (phân tích log CloudWatch, chẩn đoán sự cố trên SQS, RDS, ECS và Lambda) và CI/CD serverless (Zappa, GitHub Actions, Travis CI).}
       \end{cvitems}
     }
@@ -49,7 +50,7 @@
       \begin{cvitems} % Description(s) of tasks/responsibilities
         \item {Phát hiện ảnh gian lận (ảnh up lại, cắt, đổi màu) bằng image fingerprint cho ảnh trùng, sau đó tiền xử lý OpenCV và so độ tương đồng bằng CLIP với ngưỡng cho ảnh đã chỉnh sửa; tăng recall từ 90\% lên 99\%.}
         \item {Thực hiện POC MLOps cho model dự đoán churn trên GCP (Vertex AI, BigQuery), dữ liệu từ Teradata, Hive và Impala.}
-        \item {Phân tích cuộc gọi khách hàng bằng topic modelling (TF-IDF, LDA, BERTopic) để tìm ra các nguyên nhân chính khiến khách hàng rời mạng.}
+        \item {Phân tích cuộc gọi khách hàng bằng topic modelling (TF-IDF, LDA, BERTopic) để tìm nguyên nhân chính gây rời mạng.}
       \end{cvitems}
     }
 
